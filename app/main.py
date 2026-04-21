@@ -1,13 +1,16 @@
 """FastAPI application factory and entry point for the RAG production system."""
 
+import os
+
 from fastapi import FastAPI
-from fastapi.staticfiles import StaticFiles
 from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
+from loguru import logger
+from pinecone import Pinecone
+
 from app.api.v1 import chat, ingest
 from app.core.config import settings
-from pinecone import Pinecone
-from loguru import logger
-import os
+from app.services.bm25 import bm25_index
 
 
 def create_app() -> FastAPI:
@@ -27,15 +30,18 @@ def create_app() -> FastAPI:
 
     @app.on_event("startup")
     async def startup_event():
-        """Initialize Pinecone connection and verify index exists on startup."""
+        """Initialize Pinecone connection, verify index, and load BM25 index."""
         logger.info("Initializing Pinecone connection...")
         pc = Pinecone(api_key=settings.PINECONE_API_KEY)
-        
-        # Check if index exists, log warning if not
+
         if settings.PINECONE_INDEX_NAME not in pc.list_indexes().names():
             logger.warning(f"Index {settings.PINECONE_INDEX_NAME} not found. Please create it in the console.")
-        
+
         app.state.pinecone = pc
+
+        logger.info("Loading BM25 keyword index...")
+        bm25_index.load()
+
         logger.info("Application startup complete.")
 
     # Include Routers
@@ -51,7 +57,7 @@ def create_app() -> FastAPI:
     static_dir = os.path.join(os.path.dirname(__file__), "static")
     if os.path.exists(static_dir):
         app.mount("/static", StaticFiles(directory=static_dir), name="static")
-        
+
         @app.get("/")
         async def read_root():
             """Serve the main UI."""
@@ -61,5 +67,6 @@ def create_app() -> FastAPI:
             return {"message": "UI not found"}
 
     return app
+
 
 app = create_app()

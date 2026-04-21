@@ -290,6 +290,31 @@
             font-size: 4rem;
             margin-bottom: 20px;
         }
+
+        .message-sources {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-top: 8px;
+            max-width: 70%;
+        }
+
+        .source-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            padding: 3px 10px;
+            background: #f0f4ff;
+            border: 1px solid #c5d0f5;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            color: #4a5568;
+        }
+
+        .source-pill .source-label {
+            font-weight: 700;
+            color: #667eea;
+        }
     </style>
 </head>
 <body>
@@ -463,7 +488,7 @@
         }
 
         // Chat functionality
-        function addMessage(role, text) {
+        function addMessage(role, text, sources = []) {
             const emptyState = chatMessages.querySelector('.empty-state');
             if (emptyState) {
                 emptyState.remove();
@@ -471,13 +496,23 @@
 
             const messageDiv = document.createElement('div');
             messageDiv.className = `message ${role}`;
-            
+
             const time = new Date().toLocaleTimeString();
+
+            let sourcesHtml = '';
+            if (role === 'assistant' && sources.length > 0) {
+                const pills = sources.map(s =>
+                    `<span class="source-pill"><span class="source-label">${escapeHtml(s.label)}</span>${escapeHtml(s.filename)}</span>`
+                ).join('');
+                sourcesHtml = `<div class="message-sources">${pills}</div>`;
+            }
+
             messageDiv.innerHTML = `
                 <div class="message-bubble">${escapeHtml(text)}</div>
+                ${sourcesHtml}
                 <div class="message-time">${time}</div>
             `;
-            
+
             chatMessages.appendChild(messageDiv);
             chatMessages.scrollTop = chatMessages.scrollHeight;
         }
@@ -513,7 +548,7 @@
                 const data = await response.json();
 
                 if (response.ok) {
-                    addMessage('assistant', data.answer || 'No answer provided.');
+                    addMessage('assistant', data.answer || 'No answer provided.', data.sources || []);
                 } else {
                     addMessage('assistant', `Error: ${data.detail || 'Unknown error occurred'}`);
                 }

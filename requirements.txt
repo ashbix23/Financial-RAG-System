@@ -15,6 +15,8 @@ pinecone==5.4.2
 # Financial & specialized embeddings (BGE-Small)
 sentence_transformers==5.2.2
 numpy==1.26.4
+# BM25 keyword index for hybrid retrieval
+rank-bm25>=0.2.2
 
 # --- Document Processing & RAG Utilities ---
 # unstructured 0.15.x has no wheel for Python 3.13; use 0.18.x with 3.11/3.12
