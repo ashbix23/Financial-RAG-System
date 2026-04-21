@@ -1,12 +1,1097 @@
 [
-    {
-        "question": "What is the company's policy on remote work in 2026?",
-        "ground_truth_answer": "Employees are required to be in the office 3 days a week (Tues-Thurs) with optional remote work on Mon/Fri.",
-        "expected_context_keywords": ["hybrid", "remote", "Tues-Thurs", "office policy"]
-    },
-    {
-        "question": "How do I reset my multi-factor authentication?",
-        "ground_truth_answer": "MFA can be reset through the 'Security Settings' tab in the employee portal or by contacting the IT helpdesk at ext 404.",
-        "expected_context_keywords": ["MFA", "multi-factor authentication", "helpdesk", "ext 404"]
-    }
+  {
+    "question": "What is the primary metric used for pricing purposes in the Firm's derivative exposures, and how is it applied to credit risk calculation?",
+    "ground_truth_answer": "AVG (Average Aggregate Value) over the total life of the derivative contract is used as the primary metric for pricing purposes and is used to calculate credit risk capital and CVA.",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "AVG",
+      "primary metric",
+      "pricing purposes",
+      "credit risk capital",
+      "CVA"
+    ],
+    "source_document": "JPM-2024.pdf",
+    "source_chunk": "Firm\u2019s derivative exposures, including the bene\ufb01t of collateral,\nat future time periods. AVG over the total life of the derivative\ncontract is used as the primary metric for pricing purposes\nand is used to calculate credit risk capital and CVA, as further\ndescribed below.\nThe fair value of the Firm\u2019s derivative receivables\nincorporates CVA to re\ufb02ect the credit quality of\ncounterparties. CVA is based on the Firm\u2019s AVG to a\ncounterparty and the counterparty\u2019s credit spread in the credit\nderivative"
+  },
+  {
+    "question": "How does the Firm incorporate counterparty credit quality into the fair value of derivative receivables, and what two components does this valuation adjustment depend on?",
+    "ground_truth_answer": "The fair value of the Firm's derivative receivables incorporates CVA to reflect the credit quality of counterparties. CVA is based on the Firm's AVG to a counterparty and the counterparty's credit spread in the credit derivatives market.",
+    "question_type": "medium",
+    "difficulty": "medium",
+    "key_terms": [
+      "CVA",
+      "fair value",
+      "derivative receivables",
+      "AVG",
+      "credit spread"
+    ],
+    "source_document": "JPM-2024.pdf",
+    "source_chunk": "Firm\u2019s derivative exposures, including the bene\ufb01t of collateral,\nat future time periods. AVG over the total life of the derivative\ncontract is used as the primary metric for pricing purposes\nand is used to calculate credit risk capital and CVA, as further\ndescribed below.\nThe fair value of the Firm\u2019s derivative receivables\nincorporates CVA to re\ufb02ect the credit quality of\ncounterparties. CVA is based on the Firm\u2019s AVG to a\ncounterparty and the counterparty\u2019s credit spread in the credit\nderivative"
+  },
+  {
+    "question": "What is wrong-way risk as described in the chunk, and what implication does it have for the Firm's CVA adjustments?",
+    "ground_truth_answer": "Wrong-way risk is broadly defined as the risk that exposure to a counterparty is positively correlated with the impact of a default by the same counterparty, which could cause exposure to increase at the same time as the counterparty's capacity to meet its obligations is decreasing. To the extent that these correlations are identified, the Firm may adjust the CVA associated with a particular counterparty's AVG.",
+    "question_type": "analytical",
+    "difficulty": "hard",
+    "key_terms": [
+      "wrong-way risk",
+      "positive correlation",
+      "default",
+      "CVA adjustment",
+      "counterparty exposure"
+    ],
+    "source_document": "JPM-2024.pdf",
+    "source_chunk": "Firm\u2019s derivative exposures, including the bene\ufb01t of collateral,\nat future time periods. AVG over the total life of the derivative\ncontract is used as the primary metric for pricing purposes\nand is used to calculate credit risk capital and CVA, as further\ndescribed below.\nThe fair value of the Firm\u2019s derivative receivables\nincorporates CVA to re\ufb02ect the credit quality of\ncounterparties. CVA is based on the Firm\u2019s AVG to a\ncounterparty and the counterparty\u2019s credit spread in the credit\nderivative"
+  },
+  {
+    "question": "What was the Firm's nonperforming assets total at December 31, 2024, and what percentage increase did this represent compared to the prior year?",
+    "ground_truth_answer": "The Firm's nonperforming assets totaled $9.3 billion at December 31, 2024, up 22%.",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "nonperforming assets",
+      "$9.3 billion",
+      "December 31, 2024",
+      "22%"
+    ],
+    "source_document": "JPM-2024.pdf",
+    "source_chunk": "losses to retained loans coverage ratio of 1.87%, compared\nwith 1.75% in the prior year.\n\u2022 The Firm\u2019s nonperforming assets totaled $9.3 billion at\nDecember\u00a031, 2024, up 22%, driven by higher wholesale\nnonaccrual loans, which re\ufb02ected downgrades in Real\nEstate, concentrated in Of\ufb01ce, partially offset by lower\nconsumer nonaccrual loans, which included loan sales.\nRefer to Wholesale Credit Portfolio and Consumer Credit\nPortfolio on pages 126\u2013136 and pages 120\u2013125,\nrespectively, for additional infor"
+  },
+  {
+    "question": "What was the net value of the Treasury and CIO investment securities portfolio at December 31, 2024, and what was its average credit rating?",
+    "ground_truth_answer": "At December 31, 2024, the Treasury and CIO investment securities portfolio, net of the allowance for credit losses, was $678.3 billion, and the average credit rating of the securities comprising the portfolio was AA+.",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "Treasury",
+      "CIO",
+      "investment securities portfolio",
+      "December 31, 2024",
+      "$678.3 billion",
+      "AA+",
+      "credit rating"
+    ],
+    "source_document": "JPM-2024.pdf",
+    "source_chunk": "investments.\nInvestment securities risk\nInvestment securities risk includes the exposure associated\nwith a default in the payment of principal and interest. This\nrisk is mitigated given that the investment securities portfolio\nheld by Treasury and CIO predominantly consists of high-\nquality securities. At December\u00a031, 2024, the Treasury and\nCIO investment securities portfolio, net of the allowance for\ncredit losses, was $678.3 billion, and the average credit\nrating of the securities comprising t"
+  },
+  {
+    "question": "What was the basic earnings per share for JPMorgan Chase & Co. for the year ended December 31, 2024?",
+    "ground_truth_answer": "$19.79",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "basic earnings per share",
+      "2024",
+      "net income per share"
+    ],
+    "source_document": "JPM-2024.pdf",
+    "source_chunk": "applicable to common stockholders and basic and diluted\nEPS for the years ended December\u00a031, 2024, 2023 and\n2022.\nYear ended December 31,(in millions,except per share amounts) 2024 2023 2022\nBasic earnings per share\nNet income $ 58,471\u00a0 $ 49,552\u00a0 $ 37,676\u00a0\nLess: Preferred stock dividends 1,259\u00a0 1,501\u00a0 1,595\u00a0\nNet income applicable to commonequity 57,212\u00a0 48,051\u00a0 36,081\u00a0\nLess: Dividends and undistributedearnings allocated to participatingsecurities 344\u00a0 291\u00a0 189\u00a0\nNet income applicable to commonsto"
+  },
+  {
+    "question": "What is the average yield for total held-to-maturity securities according to the data presented?",
+    "ground_truth_answer": "The average yield for total held-to-maturity securities is 2.64%.",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "average yield",
+      "held-to-maturity securities",
+      "2.64%"
+    ],
+    "source_document": "JPM-2024.pdf",
+    "source_chunk": "Average yield \u2014\u00a0% 5.94\u00a0% 5.57\u00a0% 5.73\u00a0% 5.65\u00a0%\nTotal held-to-maturity securities\nAmortized cost $ 20,187\u00a0 $ 48,634\u00a0 $ 76,869\u00a0 $ 128,881\u00a0 $ 274,571\u00a0\nFair value 19,601\u00a0 45,311\u00a0 68,299\u00a0 114,689\u00a0 247,900\u00a0\nAverage yield 0.43\u00a0% 1.47\u00a0% 2.63\u00a0% 3.44\u00a0% 2.64\u00a0%\n(a) Average yield is computed using the effective yield of each security owned at the end of the period, weighted based on the amortized cost of each security. The\neffective yield considers the contractual coupon, amortization of premiums and accretio"
+  },
+  {
+    "question": "What types of benefits and wellness packages does JPMorganChase offer to employees and their families?",
+    "ground_truth_answer": "JPMorganChase offers extensive benefits and wellness packages that vary depending on location and include healthcare coverage, retirement benefits, life and disability insurance, access to on-site health and wellness centers, counseling and resources related to mental health, time away policies, child care access and support, tuition assistance, and financial coaching.",
+    "question_type": "factual",
+    "difficulty": "medium",
+    "key_terms": [
+      "JPMorganChase",
+      "benefits",
+      "wellness packages",
+      "employees",
+      "healthcare coverage",
+      "retirement benefits"
+    ],
+    "source_document": "JPM-2024.pdf",
+    "source_chunk": "conduct considerations. The Firm\u2019s compensation review\nprocesses seek to ensure that the Firm\u2019s employees are paid\nfairly and competitively for the work they do.\nJPMorganChase offers extensive bene\ufb01ts and wellness\npackages to support employees and their families, which vary\ndepending on location and include healthcare coverage,\nretirement bene\ufb01ts, life and disability insurance, access to on-\nsite health and wellness centers, counseling and resources\nrelated to mental health, time away policies, "
+  },
+  {
+    "question": "What was the effective date of JPMorgan Chase's reorganization of its reportable business segments, and what two former segments were combined?",
+    "ground_truth_answer": "Effective in the second quarter of 2024, the Firm reorganized its reportable business segments by combining the former Corporate & Investment Bank and Commercial Banking business segments to form one reportable segment, the Commercial & Investment Bank.",
+    "question_type": "factual",
+    "difficulty": "medium",
+    "key_terms": [
+      "reorganization",
+      "second quarter 2024",
+      "Corporate & Investment Bank",
+      "Commercial Banking",
+      "Commercial & Investment Bank"
+    ],
+    "source_document": "JPM-2024.pdf",
+    "source_chunk": "globally.\nJPMorganChase\u2019s principal bank subsidiary is JPMorgan\nChase Bank, National Association (\u201cJPMorgan Chase Bank,\nN.A.\u201d), a national banking association with U.S. branches in\n48 states and Washington, D.C. JPMorganChase\u2019s principal\nnon-bank subsidiary is J.P. Morgan Securities LLC (\u201cJ.P.\nMorgan Securities\u201d), a U.S. broker-dealer. The bank and non-\nbank subsidiaries of JPMorganChase operate nationally as\nwell as through overseas branches and subsidiaries,\nrepresentative of\ufb01ces and subsidiar"
+  },
+  {
+    "question": "What types of risk measures does Market Risk Management use at the firm level, and what additional measures may supplement these at the LOB and Corporate levels?",
+    "ground_truth_answer": "Firm level limits include VaR and stress limits. At LOB and Corporate levels, these may be supplemented by certain nonstatistical risk measures such as profit and loss drawdowns.",
+    "question_type": "factual",
+    "difficulty": "medium",
+    "key_terms": [
+      "VaR",
+      "stress limits",
+      "profit and loss drawdowns",
+      "LOB",
+      "nonstatistical risk measures"
+    ],
+    "source_document": "JPM-2024.pdf",
+    "source_chunk": "Market risk exposure is managed primarily through a series\nof limits set in the context of the market environment and\nbusiness strategy. In setting limits, Market Risk Management\ntakes into consideration factors such as market volatility,\nproduct liquidity, accommodation of client business, and\nmanagement judgment. Market Risk Management maintains\ndifferent levels of limits. Firm level limits include VaR and\nstress limits. Similarly, LOB and Corporate limits include VaR\nand stress limits and may"
+  },
+  {
+    "question": "What was the Assets Under Management (AUM) figure for AWM in 2024, and by what percentage did it increase?",
+    "ground_truth_answer": "Assets under management (AUM) of $4.0 trillion, up 18%",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "AUM",
+      "AWM",
+      "$4.0 trillion",
+      "18%"
+    ],
+    "source_document": "JPM-2024.pdf",
+    "source_chunk": "\u2022 Average loans up 9%; Card Services net\ncharge-off rate of 3.34%\n\u2022 Debit and credit card sales volume  up 8%\n\u2022 Active mobile customers  up 7%\nCIB\nROE 18%\n\u2022 Investment Banking fees up 37%; #1 ranking\nfor Global Investment Banking fees with 9.3%\nwallet share for the year\n\u2022 Markets revenue up 7%, with Fixed Income\nMarkets up 5% and Equity Markets up 13%\n\u2022 Average Banking & Payments loans up 2%;\naverage client deposits  up 5%\nAWM\nROE 34%\n\u2022 Assets under management (\"AUM\") of $4.0\ntrillion, up 18%\n\u2022 "
+  },
+  {
+    "question": "Where are gains and losses on securitizations reported according to the document?",
+    "ground_truth_answer": "Gains and losses on securitizations are reported in noninterest revenue.",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "securitizations",
+      "gains and losses",
+      "noninterest revenue"
+    ],
+    "source_document": "JPM-2024.pdf",
+    "source_chunk": "transferred assets).\nFor loan securitizations accounted for as a sale, the Firm\nrecognizes a gain or loss based on the difference between\nthe value of proceeds received (including cash, bene\ufb01cial\ninterests, or servicing assets received) and the carrying value\nof the assets sold. Gains and losses on securitizations are\nreported in noninterest revenue.\n4/21/26, 3:04 PM jpm-20241231\nhttps://www.sec.gov/Archives/edgar/data/19617/000001961725000270/jpm-20241231.htm 287/345\nJPMorgan Chase & Co./2024 F"
+  },
+  {
+    "question": "What specific types of consequences could result from geopolitical hostilities affecting JPMorganChase's operations?",
+    "ground_truth_answer": "According to the chunk, consequences could include new economic sanctions or other regulatory requirements that introduce exceptional compliance challenges for multinational companies such as JPMorganChase. Additionally, if the U.S. were to become directly involved in such conflict, it could lead to a curtailment of operations in affected countries or regions, as well as in nations aligned against the U.S. JPMorganChase could also experience more numerous and aggressive cyber attacks launched by or under the sponsorship of adversaries in such conflict. These consequences could have significant negative effects on JPMorganChase's operations and earnings both in directly affected countries or regions and globally.",
+    "question_type": "analytical",
+    "difficulty": "hard",
+    "key_terms": [
+      "economic sanctions",
+      "regulatory requirements",
+      "curtailment of operations",
+      "cyber attacks",
+      "geopolitical hostilities"
+    ],
+    "source_document": "JPM-2024.pdf",
+    "source_chunk": "\u2022 new economic sanctions or other regulatory requirements,\nincluding those that introduce exceptional compliance\nchallenges for multinational companies such as\nJPMorganChase.\nAny of the above consequences could have signi\ufb01cant\nnegative effects on JPMorganChase\u2019s operations and\nearnings, both in the countries or regions directly affected by\nthe hostilities or globally. Further, if the U.S. were to become\ndirectly involved in such a con\ufb02ict, this could lead to a\ncurtailment of any operations that "
+  },
+  {
+    "question": "What types of information does the Board of Directors receive in periodic updates from the CIO, CISO, and senior CTOC members concerning cybersecurity matters?",
+    "ground_truth_answer": "The updates generally include information regarding cybersecurity and technology developments, the Firm's Information Security Program and recommended changes to that program, cybersecurity policies and practices, and ongoing initiatives to improve information security, as well as any significant cybersecurity incidents and the Firm's efforts to address those incidents.",
+    "question_type": "factual",
+    "difficulty": "medium",
+    "key_terms": [
+      "Board of Directors",
+      "CIO",
+      "CISO",
+      "CTOC",
+      "cybersecurity updates",
+      "Information Security Program"
+    ],
+    "source_document": "JPM-2024.pdf",
+    "source_chunk": "Audit.\nThe CTOC escalates key operational risk and control issues,\nas appropriate, to the Global Technology Operating\nCommittee (\u201cGTOC\u201d) or its business control committee or to\nthe appropriate LOB and Corporate Control Committees. The\nGTOC is responsible for the governance of the Firmwide\nGlobal Technology organization, including oversight of\nFirmwide technology strategies, the delivery of technology\nand technology operations, the effective use of information\ntechnology resources, and monitoring"
+  },
+  {
+    "question": "What was the allowance for credit losses on investment securities as of December 31, 2024, 2023, and 2022?",
+    "ground_truth_answer": "As of December 31, 2024, 2023, and 2022, the allowance for credit losses on investment securities was $105 million, $94 million, and $67 million, respectively.",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "allowance for credit losses",
+      "investment securities",
+      "December 31"
+    ],
+    "source_document": "JPM-2024.pdf",
+    "source_chunk": "Note 10 for additional information on the portfolio layer method hedge\naccounting guidance.(b) As of December\u00a031, 2024, 2023 and 2022, the allowance for credit\nlosses on investment securities was $105 million, $94\u00a0million and $67\nmillion, respectively.\n(a)\n(a)\n(b)\n90 JPMorgan Chase & Co./2024 Form 10-K\n4/21/26, 3:04 PM jpm-20241231\nhttps://www.sec.gov/Archives/edgar/data/19617/000001961725000270/jpm-20241231.htm 94/345\nFIRMWIDE RISK MANAGEMENT\nRisk is an inherent part of JPMorganChase\u2019s business"
+  },
+  {
+    "question": "What was the total long-term debt for JPMorgan Chase & Co. as of December 31, 2024?",
+    "ground_truth_answer": "Long-term debt was $239,626 million as of December 31, 2024.",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "long-term debt",
+      "2024",
+      "239,626"
+    ],
+    "source_document": "JPM-2024.pdf",
+    "source_chunk": "Short-term borrowings \u2014\u00a0 999\u00a0\nOther liabilities 12,349\u00a0 11,500\u00a0\nLong-term debt 239,626\u00a0 228,542\u00a0\nTotal liabilities 324,856\u00a0 263,818\u00a0\nTotal stockholders\u2019 equity 344,758\u00a0 327,878\u00a0\nTotal liabilities and stockholders\u2019 equity $ 669,614\u00a0 $ 591,696\u00a0\n(a)\n(a)\n(b)(c)\n( c ) \nJPMorgan Chase & Co./2024 Form 10-K 317\n4/21/26, 3:04 PM jpm-20241231\nhttps://www.sec.gov/Archives/edgar/data/19617/000001961725000270/jpm-20241231.htm 328/345\nNotes to consolidated \ufb01nancial statements\nStatements of cash \ufb02ows\nYear ende"
+  },
+  {
+    "question": "What is the total amount of assets measured at fair value on a recurring basis, and what percentage do Level 3 assets represent of total Firm assets?",
+    "ground_truth_answer": "Total assets measured at fair value on a recurring basis is $1,479,913 million. Level 3 assets at fair value represent 1% of total Firm assets.",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "fair value",
+      "recurring basis",
+      "Level 3 assets",
+      "Firm assets"
+    ],
+    "source_document": "JPM-2024.pdf",
+    "source_chunk": "Securities borrowed 83,962\u00a0 \u2014\u00a0\nTrading assets:\n\u00a0\u00a0\u00a0\u00a0Trading-debt and equity instruments 576,817\u00a0 2,442\u00a0\n\u00a0\u00a0\u00a0\u00a0Derivative receivables 60,967\u00a0 8,452\u00a0\nTotal trading assets 637,784\u00a0 10,894\u00a0\nAFS securities 406,852\u00a0 8\u00a0\nLoans 41,350\u00a0 2,416\u00a0\nMSRs 9,121\u00a0 9,121\u00a0\nOther 14,073\u00a0 1,344\u00a0\nTotal assets measured at fair valueon a recurring basis 1,479,913\u00a0 23,783\u00a0\nTotal assets measured at fair value on anonrecurring basis 2,489\u00a0 1,742\u00a0\nTotal assets measured at fair value $ 1,482,402\u00a0 $ 25,525\u00a0\nTotal Firm assets $ 4,"
+  },
+  {
+    "question": "Under what circumstances does the Firm apply the cost recovery method to interest cash receipts on loans?",
+    "ground_truth_answer": "The cost recovery method is applied when there is doubt regarding the ultimate collectibility of the recorded loan balance, in which case all interest cash receipts are applied to reduce the carrying value of the loan.",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "cost recovery method",
+      "interest cash receipts",
+      "collectibility",
+      "carrying value"
+    ],
+    "source_document": "JPM-2024.pdf",
+    "source_chunk": "cash basis) if the recorded loan balance is deemed fully\ncollectible; however, if there is doubt regarding the ultimate\ncollectibility of the recorded loan balance, all interest cash\nreceipts are applied to reduce the carrying value of the loan\n(the cost recovery method). For consumer loans, application\nof this policy typically results in the Firm recognizing interest\nincome on nonaccrual consumer loans on a cash basis.\nA loan may be returned to accrual status when repayment is\nreasonably assure"
+  },
+  {
+    "question": "What was the ending balance of nonaccrual loans as of December 31, 2024?",
+    "ground_truth_answer": "$3,926 million",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "nonaccrual loans",
+      "ending balance",
+      "December 31, 2024"
+    ],
+    "source_document": "JPM-2024.pdf",
+    "source_chunk": "credit card, nonaccrual loans for the years ended\nDecember\u00a031, 2024 and 2023.\nNonaccrual loan activity\nYear ended December 31,\n(in millions) 2024 2023\nBeginning balance $ 4,203\u00a0 $ 4,325\u00a0\nAdditions: 3,225\u00a0 2,894\u00a0\nReductions:\nPrincipal payments and other 894\u00a0 1,030\u00a0\nSales 803\u00a0 276\u00a0\nCharge-offs 665\u00a0 472\u00a0\nReturned to performing status 963\u00a0 1,052\u00a0\nForeclosures and other liquidations 177\u00a0 186\u00a0\nTotal reductions 3,502\u00a0 3,016\u00a0\nNet changes (277) (122)\nEnding balance $ 3,926\u00a0 $ 4,203\u00a0\nRefer to Note 12 for "
+  },
+  {
+    "question": "What are the two primary ways the Firm uses credit derivatives?",
+    "ground_truth_answer": "First, the Firm actively manages a portfolio of credit derivatives by purchasing and selling credit protection, predominantly on corporate debt obligations, to meet the needs of customers. Second, as an end-user, the Firm uses credit derivatives to manage credit risk associated with lending exposures (loans and unfunded commitments) in its wholesale and consumer businesses and derivatives counterparty exposures in its wholesale businesses, and to manage the credit risk arising from certain financial instruments in the Firm's market-making businesses.",
+    "question_type": "factual",
+    "difficulty": "medium",
+    "key_terms": [
+      "credit derivatives",
+      "purchasing and selling credit protection",
+      "end-user",
+      "lending exposures",
+      "counterparty exposures",
+      "market-making businesses"
+    ],
+    "source_document": "JPM-2024.pdf",
+    "source_chunk": "Firm actively manages a portfolio of credit derivatives by\npurchasing and selling credit protection, predominantly on\ncorporate debt obligations, to meet the needs of customers.\nSecond, as an end-user, the Firm uses credit derivatives to\nmanage credit risk associated with lending exposures (loans\nand unfunded commitments) in its wholesale and consumer\nbusinesses and derivatives counterparty exposures in its\nwholesale businesses, and to manage the credit risk arising\nfrom certain \ufb01nancial instrum"
+  },
+  {
+    "question": "What were the impacts on the Firm's interest rate sensitivities from a +100 bps shift in short-term rates and a -100 bps shift in long-term rates under the flatter yield curve scenario?",
+    "ground_truth_answer": "A +100 bps shift in short-term rates had an impact of 1.2 to 2.5, while a -100 bps shift in long-term rates had an impact of (1.1) to (0.6).",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "flatter yield curve",
+      "short-term rates",
+      "long-term rates",
+      "bps shift",
+      "sensitivities"
+    ],
+    "source_document": "JPM-2024.pdf",
+    "source_chunk": "Flatter yield curve:\n+100 bps shift in short-term rates 1.2\u00a0 2.5\u00a0\n-100 bps shift in long-term rates (1.1) (0.6)\n(a) Re\ufb02ects the simultaneous shift of U.S. dollar and non-U.S. dollar rates,\nand the inclusion of the hedges of non-U.S. dollar capital investments.This inclusion had no impact on total sensitivities but increased U.S.\ndollar and decreased non-U.S. dollar sensitivities. Subsequent to this\nchange, non-U.S. dollar sensitivities were insigni\ufb01cant.\n(b) At December 31, 2023, represents the "
+  },
+  {
+    "question": "What accounting standard did JPMorgan Chase adopt on January 1, 2024 regarding investments in tax credit structures, and what method does it allow for eligible investments?",
+    "ground_truth_answer": "JPMorgan Chase adopted guidance on Equity Method and Joint Ventures: Accounting for Investments in Tax Credit Structures on January 1, 2024. This guidance allows the Firm to elect, on a program by program basis, to account for eligible tax-oriented investments using the proportional amortization method, which requires the cost of eligible investments to be amortized in proportion to the tax benefits received with the resulting amortization reported directly in income tax expense.",
+    "question_type": "factual",
+    "difficulty": "medium",
+    "key_terms": [
+      "proportional amortization method",
+      "tax credit structures",
+      "January 1, 2024",
+      "income tax expense"
+    ],
+    "source_document": "JPM-2024.pdf",
+    "source_chunk": "For JPMorganChase\u2019s Consolidated statements of cash\n\ufb02ows, cash is de\ufb01ned as those amounts included in cash and\ndue from banks and deposits with banks on the Consolidated\nbalance sheets.\nAccounting standard adopted January 1, 2024\nEquity Method and Joint Ventures: Accounting for\nInvestments in Tax Credit Structures Using the\nProportional Amortization Method\nThe guidance expanded the types of tax-oriented\ninvestments, beyond affordable housing tax credit\ninvestments, that the Firm can elect on a p"
+  },
+  {
+    "question": "What was the Firm's Supplementary Leverage Ratio (SLR) for the three months ended December 31, 2024, and how did it compare to the prior year period?",
+    "ground_truth_answer": "The Firm's SLR was 6.1% for the three months ended December 31, 2024, which was the same as the SLR for the three months ended December 31, 2023, also at 6.1%.",
+    "question_type": "comparative",
+    "difficulty": "easy",
+    "key_terms": [
+      "SLR",
+      "Supplementary Leverage Ratio",
+      "December 31, 2024",
+      "December 31, 2023",
+      "6.1%"
+    ],
+    "source_document": "JPM-2024.pdf",
+    "source_chunk": "The following table presents the components of the Firm\u2019s\nSLR.\nThree months ended(in millions, except ratio)\nDecember 31,\n2024\nDecember 31,\n2023\nTier 1 capital $ 294,881\u00a0 $ 277,306\u00a0\nTotal average assets 4,125,167\u00a0 3,885,632\u00a0\nLess: Regulatory capitaladjustments 54,668\u00a0 54,432\u00a0\nTotal adjusted average assets 4,070,499\u00a0 3,831,200\u00a0\nAdd: Off-balance sheet exposures 767,069\u00a0 709,265\u00a0\nTotal leverage exposure $ 4,837,568\u00a0 $ 4,540,465\u00a0\nSLR 6.1\u00a0% 6.1\u00a0%\n(a) For purposes of calculating the SLR, includes quar"
+  },
+  {
+    "question": "What are the specific workforce-related risks that could materially and adversely affect JPMorganChase's businesses according to this document chunk?",
+    "ground_truth_answer": "JPMorganChase's businesses could be materially and adversely affected by staffing shortages, particularly in tight labor markets, and by the possibility that significant portions of JPMorganChase's workforce are unable to work effectively due to illness, quarantines, shelter-in-place arrangements, government actions or other restrictions in connection with health emergencies, the spread of infectious diseases, epidemics or pandemics, or due to extraordinary events beyond JPMorganChase's control such as natural disasters or an outbreak or escalation of hostilities.",
+    "question_type": "factual",
+    "difficulty": "medium",
+    "key_terms": [
+      "workforce risks",
+      "staffing shortages",
+      "health emergencies",
+      "pandemics",
+      "natural disasters"
+    ],
+    "source_document": "JPM-2024.pdf",
+    "source_chunk": "employees of vendors, custodians and \ufb01nancial markets\ninfrastructures, and of businesses that it may seek to acquire.\nJPMorganChase\u2019s businesses could be materially and\nadversely affected by:\n\u2022 the ineffective implementation of business decisions\n\u2022 any failure to institute controls that appropriately address\nrisks associated with business activities, or to appropriately\ntrain employees with respect to those risks and controls\n\u2022 staf\ufb01ng shortages, particularly in tight labor markets\n\u2022 the possibi"
+  },
+  {
+    "question": "According to the document, what are the five main objectives that cyber attacks on JPMorganChase are designed to accomplish?",
+    "ground_truth_answer": "According to the chunk, cyber attacks on JPMorganChase are designed to: (1) obtain unauthorized access to JPMorganChase's systems or to confidential information belonging to JPMorganChase or its clients, customers, counterparties or employees, (2) manipulate data, (3) destroy data or systems with the aim of rendering services unavailable, (4) disrupt, sabotage or degrade service on JPMorganChase's systems, and (5) steal money or extort money through the use of so-called \"ransomware.\"",
+    "question_type": "factual",
+    "difficulty": "medium",
+    "key_terms": [
+      "cyber attacks",
+      "objectives",
+      "unauthorized access",
+      "manipulate data",
+      "ransomware"
+    ],
+    "source_document": "JPM-2024.pdf",
+    "source_chunk": "23\n4/21/26, 3:04 PM jpm-20241231\nhttps://www.sec.gov/Archives/edgar/data/19617/000001961725000270/jpm-20241231.htm 26/345\nPart I\nJPMorganChase\u2019s businesses depend, are unable to meet\nthe requirements of JPMorganChase\u2019s businesses and\noperations or bank regulatory standards, or if they fail or have\nother signi\ufb01cant shortcomings, JPMorganChase could be\nmaterially and adversely affected.\nA successful cyber attack affecting JPMorganChase\ncould cause signi\ufb01cant harm to JPMorganChase and its\nclients a"
+  },
+  {
+    "question": "What type of attack did the nation-state associated threat actor use to compromise a legacy test account at Microsoft, and when did this attack begin?",
+    "ground_truth_answer": "Beginning in late November 2023, a nation-state associated threat actor used a password spray attack to compromise a legacy test account.",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "password spray attack",
+      "legacy test account",
+      "late November 2023",
+      "nation-state"
+    ],
+    "source_document": "MSFT-10K.pdf",
+    "source_chunk": "disclose sensitive information, such as passwords, or take other actions to gain access to our data or our users\u2019 or \ncustomers\u2019 data; or acting in a coordinated manner or conducting coordinated attacks. For example, as previously \ndisclosed in our Form 8-K filed with the Securities and Exchange Commission on January 19, 2024 and amended on \nMarch 8, 2024, beginning in late November 2023, a nation-state associated threat actor used a password spray attack to \ncompromise a legacy test account and"
+  },
+  {
+    "question": "What are the four initial domains that Microsoft's regulatory governance framework focuses on?",
+    "ground_truth_answer": "The four initial domains are Responsible AI, Privacy, Digital Safety, and Cybersecurity.",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "regulatory governance framework",
+      "four domains",
+      "Responsible AI",
+      "Privacy",
+      "Digital Safety",
+      "Cybersecurity"
+    ],
+    "source_document": "MSFT-10K.pdf",
+    "source_chunk": "PART I\nItem 1\n \nCUSTOMERS\nOur customers include individual consumers, small and medium organizations, large global enterprises, public-sector \ninstitutions, Internet service providers, application developers, and OEMs. Our practice is to ship our products promptly \nupon receipt of purchase orders from customers; consequently, backlog is not significant.\nGOVERNMENT REGULATION \nWe are subject to a wide range of laws, regulations, and legal requirements in the U.S. and globally, including those tha"
+  },
+  {
+    "question": "What was the total intangible assets amortization expense for fiscal year 2024, and how does it compare to fiscal year 2023?",
+    "ground_truth_answer": "Intangible assets amortization expense was $4.8 billion for fiscal year 2024, compared to $2.5 billion for fiscal year 2023, representing an increase of $2.3 billion year-over-year.",
+    "question_type": "comparative",
+    "difficulty": "medium",
+    "key_terms": [
+      "intangible assets",
+      "amortization expense",
+      "fiscal year 2024",
+      "fiscal year 2023"
+    ],
+    "source_document": "MSFT-10K.pdf",
+    "source_chunk": "Customer-related   6,038   (3,051)   2,987   7,281   (4,047)   3,234 \nContract-based   58   (19)   39   29   (15)   14 \n                      \n                         \nTotal  $ 44,509  $ (16,912)  $ 27,597  $ 23,490  $ (14,124)  $ 9,366 \n                         \n \n(a) Includes intangible assets of $22.0 billion related to Activision Blizzard. See Note 8 \u2013 Business Combinations for \nfurther information.\nNo material impairments of intangible assets were identified during fiscal years 2024, 2023,"
+  },
+  {
+    "question": "What are the main components of revenue mentioned for the search and news advertising segment?",
+    "ground_truth_answer": "Search and news advertising comprises Bing (including Copilot), Microsoft News, Microsoft Edge, and third-party affiliates.",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "search and news advertising",
+      "Bing",
+      "Microsoft News",
+      "Microsoft Edge",
+      "third-party affiliates"
+    ],
+    "source_document": "MSFT-10K.pdf",
+    "source_chunk": "subscriptions; Xbox Cloud Gaming; advertising; third-party disc royalties; and other cloud services.\n\u2022 Search and news advertising, comprising Bing (including Copilot), Microsoft News, Microsoft Edge, and third-\nparty affiliates.\nRevenue and costs are generally directly attributed to our segments. However, due to the integrated structure of our \nbusiness, certain revenue recognized and costs incurred by one segment may benefit other segments. Revenue from \ncertain contracts is allocated among th"
+  },
+  {
+    "question": "According to the chunk, how does Microsoft account for its VIE investments and why?",
+    "ground_truth_answer": "Microsoft's VIE investments are not consolidated and the majority are accounted for under the equity method of accounting because Microsoft has determined it is not the primary beneficiary of any of its VIE investments. This determination is based on Microsoft evaluating whether it has (1) the power to direct the activities that most significantly impact the VIE's economic performance, and (2) the obligation to absorb losses or the right to receive benefits from the VIE that could potentially be significant to the VIE.",
+    "question_type": "analytical",
+    "difficulty": "medium",
+    "key_terms": [
+      "VIE investments",
+      "primary beneficiary",
+      "equity method",
+      "consolidated",
+      "economic performance"
+    ],
+    "source_document": "MSFT-10K.pdf",
+    "source_chunk": "beneficiary of the VIE, in which case we would be required to consolidate the entity. We evaluate whether we have (1) the \npower to direct the activities that most significantly impact the VIE\u2019s economic performance, and (2) the obligation to \nabsorb losses or the right to receive benefits from the VIE that could potentially be significant to the VIE. We have \ndetermined we are not the primary beneficiary of any of our VIE investments. Therefore, our VIE investments are not \nconsolidated and the"
+  },
+  {
+    "question": "What was the total fair value of U.S. government and agency securities with unrealized losses of 12 months or greater as of June 30, 2023?",
+    "ground_truth_answer": "The total fair value of U.S. government and agency securities with unrealized losses of 12 months or greater as of June 30, 2023 was $45,273 million.",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "U.S. government and agency securities",
+      "June 30, 2023",
+      "12 Months or Greater",
+      "fair value"
+    ],
+    "source_document": "MSFT-10K.pdf",
+    "source_chunk": "U.S. government and agency \nsecurities  $ 529  $ (12)  $ 45,821  $ (2,936)  $ 46,350  $ (2,948)\nForeign government bonds   79   (2)   180   (14)   259   (16)\nMortgage- and asset-backed \nsecurities   201   (1)   409   (34)   610   (35)\nCorporate notes and bonds   1,310   (9)   5,779   (310)   7,089   (319)\nMunicipal securities   38   (1)   243   (29)   281   (30)\n                         \n                         \nTotal  $ 2,157  $ (25)  $ 52,432  $ (3,323)  $ 54,589  $ (3,348)\n                  "
+  },
+  {
+    "question": "What is the remaining transition tax liability as of June 30, 2024, and how much of it is due in the first quarter of fiscal year 2025?",
+    "ground_truth_answer": "As of June 30, 2024, the remaining transition tax liability is $7.6 billion, of which $3.8 billion is short-term and payable in the first quarter of fiscal year 2025.",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "transition tax liability",
+      "June 30, 2024",
+      "$7.6 billion",
+      "$3.8 billion",
+      "first quarter fiscal year 2025"
+    ],
+    "source_document": "MSFT-10K.pdf",
+    "source_chunk": "that are not presented as construction commitments above.\nIncome Taxes\nAs a result of the TCJA, we are required to pay a one-time transition tax on deferred foreign income not previously subject \nto U.S. income tax. Under the TCJA, the transition tax is payable in interest-free installments over eight years, with 8% due \nin each of the first five years, 15% in year six, 20% in year seven, and 25% in year eight. As of June 30, 2024, we had a \nremaining transition tax liability of $7.6 billion, of"
+  },
+  {
+    "question": "What is Microsoft Research described as, and what are its main areas of focus?",
+    "ground_truth_answer": "Microsoft Research is described as one of the world's largest corporate research organizations, which focuses on fundamental research in AI, computer science, and a broad range of other disciplines.",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "Microsoft Research",
+      "corporate research organizations",
+      "AI",
+      "computer science"
+    ],
+    "source_document": "MSFT-10K.pdf",
+    "source_chunk": "Microsoft Research, one of the world\u2019s largest corporate research organizations, which focuses on fundamental \nresearch in AI, computer science, and a broad range of other disciplines.\n\u2022 LinkedIn \u2013 focuses on our services that transform the way professionals grow their network and find jobs and \nthe way businesses hire, market, sell, and learn. \n\u2022 Gaming \u2013 focuses on developing hardware, content, and services across a large range of platforms to help \ngrow our user base through game experiences "
+  },
+  {
+    "question": "According to the document, what types of commitments has Microsoft made regarding access to information in LinkedIn and other products?",
+    "ground_truth_answer": "Microsoft has made commitments to its members and users to limit access to or use of valuable information and content contained in LinkedIn and other Microsoft products and services that are protected by contractual restrictions or technical measures.",
+    "question_type": "factual",
+    "difficulty": "medium",
+    "key_terms": [
+      "commitments",
+      "members",
+      "users",
+      "limit access",
+      "information",
+      "LinkedIn",
+      "contractual restrictions",
+      "technical measures"
+    ],
+    "source_document": "MSFT-10K.pdf",
+    "source_chunk": "determine where and how to operate datacenters in response to customer or user expectations or governmental rules or \nactions, may increase costs or hinder sales of our products and services.\nWe may not be able to protect information in our products and services from use by others. LinkedIn and other \nMicrosoft products and services contain valuable information and content protected by contractual restrictions or technical \nmeasures. In certain cases, we have made commitments to our members and "
+  },
+  {
+    "question": "Who audited Microsoft's internal control over financial reporting as of June 30, 2024?",
+    "ground_truth_answer": "Deloitte & Touche LLP audited Microsoft's internal control over financial reporting as of June 30, 2024.",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "Deloitte & Touche LLP",
+      "internal control",
+      "June 30, 2024"
+    ],
+    "source_document": "MSFT-10K.pdf",
+    "source_chunk": "effective as of June 30, 2024. There were no changes in our internal control over financial reporting during the quarter \nended June 30, 2024 that have materially affected, or are reasonably likely to materially affect, our internal control over \nfinancial reporting. Deloitte & Touche LLP has audited our internal control over financial reporting as of June 30, 2024; their \nreport is included in Item 9A. \n98\n4/21/26, 3:02 PM 10-K\nhttps://www.sec.gov/Archives/edgar/data/789019/000095017024087843/m"
+  },
+  {
+    "question": "What components does Microsoft identify as critical dependencies for its datacenters, and what specific challenge exists regarding GPU supply?",
+    "ground_truth_answer": "Microsoft's datacenters depend on the availability of permitted and buildable land, predictable energy, networking supplies, and servers, including graphics processing units (GPUs) and other components. Some of Microsoft's products contain certain components for which there are very few qualified suppliers, and extended disruptions at these suppliers could impact the ability to manufacture devices on time to meet consumer demand.",
+    "question_type": "analytical",
+    "difficulty": "medium",
+    "key_terms": [
+      "datacenters",
+      "GPUs",
+      "suppliers",
+      "manufacturing",
+      "components"
+    ],
+    "source_document": "MSFT-10K.pdf",
+    "source_chunk": "evolving needs of our customers, particularly given the growing demand for AI services. Our datacenters depend on the \navailability of permitted and buildable land, predictable energy, networking supplies, and servers, including graphics \nprocessing units (\u201cGPUs\u201d) and other components.\nOur devices are primarily manufactured by third-party contract manufacturers. For the majority of our products, we have \nthe ability to use other manufacturers if a current vendor becomes unavailable or unable to "
+  },
+  {
+    "question": "According to the Risk Factors section, what range of competitor sizes does Microsoft face in the technology sector?",
+    "ground_truth_answer": "Microsoft's competitors range in size from diversified global companies with significant research and development resources to small, specialized firms whose narrower product lines may let them be more effective in deploying technical, marketing, and financial resources.",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "competitors",
+      "diversified global companies",
+      "small specialized firms",
+      "research and development"
+    ],
+    "source_document": "MSFT-10K.pdf",
+    "source_chunk": "media, and others interested in Microsoft to review the information we post on the social media channels listed on our \nInvestor Relations website.\n4/21/26, 3:02 PM 10-K\nhttps://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm 30/160\n19\n4/21/26, 3:02 PM 10-K\nhttps://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm 31/160\nPART I\nItem 1A\n \nITEM 1A. RISK FACTORS\nOur operations and financial results are subject to various risks and uncertainties,"
+  },
+  {
+    "question": "What percentage of foreign income before tax was generated by Microsoft's foreign regional operating center in Ireland in fiscal year 2024?",
+    "ground_truth_answer": "In fiscal year 2024, Microsoft's foreign regional operating center in Ireland generated 83% of the company's foreign income before tax.",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "Ireland",
+      "foreign regional operating center",
+      "foreign income before tax",
+      "fiscal year 2024",
+      "83%"
+    ],
+    "source_document": "MSFT-10K.pdf",
+    "source_chunk": "2022, as the value of future U.S. tax deductions exceeded the current tax liability from the U.S. global intangible low-taxed \nincome (\u201cGILTI\u201d) tax.\nThe decrease from the federal statutory rate in fiscal year 2024 and 2023 is primarily due to earnings taxed at lower rates \nin foreign jurisdictions resulting from producing and distributing our products and services through our foreign regional \noperations center in Ireland. The decrease from the federal statutory rate in fiscal year 2022 is prima"
+  },
+  {
+    "question": "According to the document, how are returns and credits estimated and when are they updated?",
+    "ground_truth_answer": "Returns and credits are estimated at contract inception and updated at the end of each reporting period if additional information becomes available.",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "returns",
+      "credits",
+      "contract inception",
+      "reporting period"
+    ],
+    "source_document": "MSFT-10K.pdf",
+    "source_chunk": "including the exercise pattern of certain benefits across our portfolio of customers. \nOur products are generally sold with a right of return, we may provide other credits or incentives, and in certain instances \nwe estimate customer usage of our products and services, which are accounted for as variable consideration when \ndetermining the amount of revenue to recognize. Returns and credits are estimated at contract inception and updated at \nthe end of each reporting period if additional informa"
+  },
+  {
+    "question": "What is the total finance lease liability as of June 30, 2024, and how does it compare to the total operating lease liability?",
+    "ground_truth_answer": "The total finance lease liabilities as of June 30, 2024 are $27,145 million, while the total operating lease liabilities are $19,077 million. The finance lease liabilities exceed operating lease liabilities by $8,068 million.",
+    "question_type": "comparative",
+    "difficulty": "medium",
+    "key_terms": [
+      "finance lease liabilities",
+      "operating lease liabilities",
+      "June 30, 2024",
+      "$27,145 million",
+      "$19,077 million"
+    ],
+    "source_document": "MSFT-10K.pdf",
+    "source_chunk": "Operating lease liabilities   15,497   12,728 \n         \n         \nTotal operating lease liabilities  $ 19,077  $ 15,137 \n         \n         \nFinance Leases         \n         \nProperty and equipment, at cost  $ 32,248  $ 20,538 \nAccumulated depreciation   (6,386)   (4,647)\n         \n         \nProperty and equipment, net  $ 25,862  $ 15,891 \n         \n         \nOther current liabilities  $ 2,349  $ 1,197 \nOther long-term liabilities   24,796   15,870 \n         \n         \nTotal finance lease liabi"
+  },
+  {
+    "question": "What was the total net property and equipment value as of June 30, 2024, and how much accumulated depreciation had been applied to reach this amount?",
+    "ground_truth_answer": "The total net property and equipment value as of June 30, 2024 was $135,591 million. This was calculated from total property and equipment at cost of $212,012 million minus accumulated depreciation of $76,421 million.",
+    "question_type": "factual",
+    "difficulty": "medium",
+    "key_terms": [
+      "property and equipment",
+      "June 30, 2024",
+      "accumulated depreciation",
+      "net value"
+    ],
+    "source_document": "MSFT-10K.pdf",
+    "source_chunk": "The components of property and equipment were as follows: \n \n(In millions)  \n  \n    \nJune 30,  2024  2023 \n   \nLand  $ 8,163  $ 5,683 \nBuildings and improvements   93,943   68,465 \nLeasehold improvements   9,594   8,537 \nComputer equipment and software   93,780   74,961 \nFurniture and equipment   6,532   6,246 \n      \n      \nTotal, at cost   212,012   163,892 \nAccumulated depreciation   (76,421)   (68,251)\n      \n      \nTotal, net  $ 135,591  $ 95,641 \n         \n \nDuring fiscal years 2024, 2023,"
+  },
+  {
+    "question": "What specific challenges does Microsoft face in attracting and retaining talented employees according to this risk disclosure?",
+    "ground_truth_answer": "Microsoft faces challenges in attracting and retaining talented employees due to the extremely competitive market for highly skilled workers and leaders in the industry. Additionally, the company is limited in its ability to recruit internationally by restrictive domestic immigration laws and restraints on the flow of technical and professional talent resulting from changes to U.S. immigration policies.",
+    "question_type": "analytical",
+    "difficulty": "medium",
+    "key_terms": [
+      "talent retention",
+      "immigration laws",
+      "competitive market",
+      "skilled workers"
+    ],
+    "source_document": "MSFT-10K.pdf",
+    "source_chunk": "Changes to trade policy or agreements as a result of populism, protectionism, or economic nationalism may result in higher \ntariffs, local sourcing initiatives, and non-local sourcing restrictions, export controls, investment restrictions, or other \ndevelopments that make it more difficult to sell our products in foreign countries. Disruptions of these kinds in developed or \nemerging markets could negatively impact demand for our products and services, impair our ability to operate in certain \nr"
+  },
+  {
+    "question": "When was Mr. Numoto appointed Executive Vice President and Chief Marketing Officer, and what was his previous title?",
+    "ground_truth_answer": "Mr. Numoto was appointed Executive Vice President and Chief Marketing Officer in October 2023. Prior to that appointment, he served as Executive Vice President and Commercial Chief Marketing Officer from March 2020.",
+    "question_type": "factual",
+    "difficulty": "medium",
+    "key_terms": [
+      "Numoto",
+      "Chief Marketing Officer",
+      "October 2023",
+      "Executive Vice President"
+    ],
+    "source_document": "MSFT-10K.pdf",
+    "source_chunk": "Mr. Numoto was appointed Executive Vice President and Chief Marketing Officer in October 2023. He served as Executive \nVice President and Commercial Chief Marketing Officer from March 2020. Mr. Numoto served as a Corporate Vice \nPresident, Cloud Marketing from January 2012. Prior to that, Mr. Numoto served as a Corporate Vice President for Office \n365 Marketing from 2004, where he led the transformation from traditional on-premises packaged software to the \nintroduction of Office 365. Since join"
+  },
+  {
+    "question": "What is the typical time range for hardware warranty coverage that Microsoft provides?",
+    "ground_truth_answer": "Hardware warranty terms generally include parts and labor over a period generally ranging from 90 days to three years.",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "hardware warranty",
+      "90 days",
+      "three years",
+      "parts and labor"
+    ],
+    "source_document": "MSFT-10K.pdf",
+    "source_chunk": "amortization of capitalized software development costs. Capitalized software development costs are amortized over the \nestimated lives of the products. \n64\n4/21/26, 3:02 PM 10-K\nhttps://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm 91/160\nPART II\nItem 8\n \nProduct Warranty \nWe provide for the estimated costs of fulfilling our obligations under hardware and software warranties at the time the \nrelated revenue is recognized. For hardware warranties, we estimate the cos"
+  },
+  {
+    "question": "According to the chunk, what are two potential negative impacts that government contract modifications could have on Microsoft?",
+    "ground_truth_answer": "Government contracts may be subject to periodic funding approval, reductions, cancellations, or delays, which could adversely impact public-sector demand for Microsoft's products and services. These events could negatively impact the company's financial condition, results of operations, and reputation.",
+    "question_type": "analytical",
+    "difficulty": "medium",
+    "key_terms": [
+      "government contracts",
+      "funding approval",
+      "financial condition",
+      "results of operations",
+      "reputation",
+      "public-sector demand"
+    ],
+    "source_document": "MSFT-10K.pdf",
+    "source_chunk": "certain circumstances contracts may be rescinded. Some agreements may allow a government to terminate without cause \nand provide for higher liability limits for certain losses. Some contracts may be subject to periodic funding approval, \nreductions, cancellations, or delays which could adversely impact public-sector demand for our products and services. \nThese events could negatively impact our financial condition, results of operations, and reputation.\nWe may have additional tax liabilities. We"
+  },
+  {
+    "question": "What was the balance at the end of the period for Investments, and how does it compare to the beginning balance?",
+    "ground_truth_answer": "The balance at the end of the period for Investments was $(2,625), compared to the beginning balance of $(3,582). This represents an improvement of $957, which is the net change related to investments.",
+    "question_type": "comparative",
+    "difficulty": "medium",
+    "key_terms": [
+      "Investments",
+      "Balance, end of period",
+      "Balance, beginning of period",
+      "net change"
+    ],
+    "source_document": "MSFT-10K.pdf",
+    "source_chunk": "Unrealized gains (losses), net of tax of $(4), $9, and $(15)   (14)   34   (57)\nReclassification adjustments for (gains) losses included in other income (expense), \nnet   48   (61)   79 \nTax expense (benefit) included in provision for income taxes   (10)   13   (16)\n          \n             \nAmounts reclassified from accumulated other comprehensive loss   38   (48)   63 \n          \n             \nNet change related to derivatives, net of tax of $6, $(4), and $1   24   (14)   6 \n          \n        "
+  },
+  {
+    "question": "What was the total balance of the allowance for doubtful accounts at the end of the fiscal year 2024, and how much was charged to costs and other during that year?",
+    "ground_truth_answer": "The balance at the end of the fiscal year 2024 was $884 million, and $386 million was charged to costs and other during that year.",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "allowance for doubtful accounts",
+      "balance",
+      "2024",
+      "charged to costs and other"
+    ],
+    "source_document": "MSFT-10K.pdf",
+    "source_chunk": "term with revenue recognized ratably over the contract period, and multi-year on-premises licenses that are invoiced \nannually with revenue recognized upfront.\nAs of June 30, 2024 and 2023, long-term accounts receivable, net of allowance for doubtful accounts, was $4.9 billion and \n$4.5 billion, respectively, and is included in other long-term assets in our consolidated balance sheets.\nThe allowance for doubtful accounts reflects our best estimate of probable losses inherent in the accounts rece"
+  },
+  {
+    "question": "What is the date of the Ninth Supplemental Indenture for the 1.850% Notes due 2020 and other notes, and who is the Trustee?",
+    "ground_truth_answer": "The Ninth Supplemental Indenture is dated as of February 12, 2015, and U.S. Bank National Association serves as the Trustee.",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "Ninth Supplemental Indenture",
+      "February 12, 2015",
+      "U.S. Bank National Association",
+      "Trustee"
+    ],
+    "source_document": "MSFT-10K.pdf",
+    "source_chunk": "8-K \n \n   \n \n 4.2  \n \n 12/6/2013 \n       \n4.12\n \nNinth Supplemental Indenture for \n1.850% Notes due 2020, 2.375% \nNotes due 2022, 2.700% Notes due \n2025, 3.500% Notes due 2035, \n3.750% Notes due 2045, and \n4.000% Notes due 2055, dated as of \nFebruary 12, 2015, between \nMicrosoft Corporation and U.S. Bank \nNational Association, as Trustee, to \nthe Indenture, dated as of May 18, \n2009, between Microsoft Corporation \nand The Bank of New York Mellon \nTrust Company, N.A., as trustee  \n \n \n 8-K \n \n   "
+  },
+  {
+    "question": "What conclusion did the Chief Executive Officer and Chief Financial Officer reach regarding the effectiveness of disclosure controls and procedures?",
+    "ground_truth_answer": "The Chief Executive Officer and Chief Financial Officer have concluded that these disclosure controls and procedures are effective.",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "disclosure controls and procedures",
+      "Chief Executive Officer",
+      "Chief Financial Officer",
+      "effective"
+    ],
+    "source_document": "MSFT-10K.pdf",
+    "source_chunk": "Financial Officer, we have evaluated the effectiveness of our disclosure controls and procedures as required by Exchange \nAct Rule 13a-15(b) as of the end of the period covered by this report. Based on that evaluation, the Chief Executive Officer \nand Chief Financial Officer have concluded that these disclosure controls and procedures are effective. \nREPORT OF MANAGEMENT ON INTERNAL CONTROL OVER FINANCIAL REPORTING \nOur management is responsible for establishing and maintaining adequate internal"
+  },
+  {
+    "question": "According to the chunk, when is technological feasibility for software products determined to be reached?",
+    "ground_truth_answer": "Technological feasibility for software products is reached after all high-risk development issues have been resolved through coding and testing, which generally occurs shortly before the products are released to production.",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "technological feasibility",
+      "software products",
+      "high-risk development issues",
+      "released to production"
+    ],
+    "source_document": "MSFT-10K.pdf",
+    "source_chunk": "technological feasibility of a product is established. We have determined that technological feasibility for our software \nproducts is reached after all high-risk development issues have been resolved through coding and testing. Generally, this \noccurs shortly before the products are released to production. The amortization of these costs is included in cost of \nrevenue over the estimated life of the products. \nLegal and Other Contingencies \nThe outcomes of legal proceedings and claims brought a"
+  },
+  {
+    "question": "What Apple products were announced in the Third Quarter of 2024?",
+    "ground_truth_answer": "iPad Air, iPad Pro, iOS 18, macOS Sequoia, iPadOS 18, watchOS 11, visionOS 2 and tvOS 18 updates to the Company's operating systems, and Apple Intelligence\u2122, a personal intelligence system that uses generative models.",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "Third Quarter 2024",
+      "iPad Air",
+      "iPad Pro",
+      "Apple Intelligence"
+    ],
+    "source_document": "AAPL-2024.pdf",
+    "source_chunk": "First Quarter 2024:\n\u2022 MacBook Pro 14-in.;\n\u2022 MacBook Pro 16-in.; and\n\u2022 iMac.\nSecond Quarter 2024:\n\u2022 MacBook Air 13-in.; and\n\u2022 MacBook Air 15-in.\nThird Quarter 2024:\n\u2022 iPad Air;\n\u2022 iPad Pro;\n\u2022 iOS 18, macOS Sequoia, iPadOS 18, watchOS 11, visionOS 2 and tvOS 18, updates to the Company\u2019s operating systems; and\n\u2022 Apple Intelligence\u2122, a personal intelligence system that uses generative models.\nFourth Quarter 2024:\n\u2022 iPhone 16, iPhone 16 Plus, iPhone 16 Pro and iPhone 16 Pro Max;\n\u2022 Apple Watch Series 1"
+  },
+  {
+    "question": "What was the average price paid per share during Apple's share repurchase activity in the period from June 30, 2024 to August 3, 2024?",
+    "ground_truth_answer": "$224.11 per share",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "average price paid per share",
+      "June 30, 2024 to August 3, 2024",
+      "open market purchases"
+    ],
+    "source_document": "AAPL-2024.pdf",
+    "source_chunk": "4/21/26, 3:01 PM aapl-20240928\nhttps://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm 28/78\nPART II\nItem 5.\u00a0\u00a0\u00a0\u00a0Market for Registrant\u2019s Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Securities\nThe Company\u2019s common stock is traded on The Nasdaq Stock Market LLC under the symbol AAPL.\nHolders\nAs of October\u00a018, 2024, there were 23,301 shareholders of record.\nPurchases of Equity Securities by the Issuer and Af\ufb01liated Purchasers\nShare repurchase"
+  },
+  {
+    "question": "What are the three main components of a company's internal control over financial reporting as described in this document?",
+    "ground_truth_answer": "According to the document, internal control over financial reporting includes: (1) policies and procedures that pertain to maintenance of records that accurately and fairly reflect the transactions and dispositions of assets; (2) procedures that provide reasonable assurance that transactions are recorded as necessary to permit preparation of financial statements in accordance with generally accepted accounting principles, and that receipts and expenditures are made only in accordance with authorizations of management and directors; and (3) procedures that provide reasonable assurance regarding prevention or timely detection of unauthorized acquisition, use, or disposition of the company's assets that could have a material effect on the financial statements.",
+    "question_type": "factual",
+    "difficulty": "medium",
+    "key_terms": [
+      "internal control",
+      "financial reporting",
+      "three components",
+      "asset disposition",
+      "authorized transactions"
+    ],
+    "source_document": "AAPL-2024.pdf",
+    "source_chunk": "principles. A company\u2019s internal control over \ufb01nancial reporting includes those policies and procedures that (1)\u00a0pertain to the\nmaintenance of records that, in reasonable detail, accurately and fairly re\ufb02ect the transactions and dispositions of the assets of the\ncompany; (2)\u00a0provide reasonable assurance that transactions are recorded as necessary to permit preparation of \ufb01nancial statements in\naccordance with generally accepted accounting principles, and that receipts and expenditures of the com"
+  },
+  {
+    "question": "What are the geographic locations where Apple relies on outsourcing partners for component supply and final assembly?",
+    "ground_truth_answer": "The Company relies on single-source outsourcing partners in the U.S., Asia and Europe to supply and manufacture many components, and on outsourcing partners primarily located in Asia, for final assembly of substantially all of the Company's hardware products.",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "outsourcing partners",
+      "geographic locations",
+      "component supply",
+      "final assembly",
+      "U.S.",
+      "Asia",
+      "Europe"
+    ],
+    "source_document": "AAPL-2024.pdf",
+    "source_chunk": "conduct, violations of the supplier code of conduct occur from time to time and can materially adversely affect the Company\u2019s business,\nreputation, results of operations and \ufb01nancial condition.\nThe Company relies on single-source outsourcing partners in the U.S., Asia and Europe to supply and manufacture many components,\nand on outsourcing partners primarily located in Asia, for \ufb01nal assembly of substantially all of the Company\u2019s hardware products. Any\nfailure of these partners to perform can ha"
+  },
+  {
+    "question": "How does Apple determine stand-alone selling prices (SSPs) for performance obligations when observable prices are not available?",
+    "ground_truth_answer": "When observable prices are not available, SSPs are established that reflect the Company's best estimates of what the selling prices of the performance obligations would be if they were sold regularly on a stand-alone basis. The Company's process considers multiple factors including prices charged by the Company for similar offerings, market trends in the pricing for similar offerings, product-specific business objectives and the estimated cost to provide the performance obligation.",
+    "question_type": "analytical",
+    "difficulty": "medium",
+    "key_terms": [
+      "stand-alone selling prices",
+      "SSPs",
+      "observable prices",
+      "performance obligations"
+    ],
+    "source_document": "AAPL-2024.pdf",
+    "source_chunk": "of services, as applicable.\nThe Company records reductions to Products net sales related to future product returns, price protection and other customer incentive\nprograms based on the Company\u2019s expectations and historical experience.\nFor arrangements with multiple performance obligations, which represent promises within an arrangement that are distinct, the Company\nallocates revenue to all distinct performance obligations based on their relative stand-alone selling prices (\u201cSSPs\u201d). When availabl"
+  },
+  {
+    "question": "What was the Services gross margin percentage in 2024, and how did it compare to 2023?",
+    "ground_truth_answer": "The Services gross margin percentage in 2024 was 73.9%, compared to 70.8% in 2023, representing an increase. This increase was due primarily to a different Services mix.",
+    "question_type": "comparative",
+    "difficulty": "easy",
+    "key_terms": [
+      "Services gross margin percentage",
+      "2024",
+      "2023",
+      "73.9%",
+      "70.8%"
+    ],
+    "source_document": "AAPL-2024.pdf",
+    "source_chunk": "Wearables, Home and Accessories\nWearables, Home and Accessories net sales decreased during 2024 compared to 2023 due primarily to lower net sales of Wearables\nand Accessories.\nServices\nServices net sales increased during 2024 compared to 2023 due primarily to higher net sales from advertising, the App Store and cloud\nservices.\n(1)\n\u00ae \nApple Inc. | 2024 Form 10-K | 23\n4/21/26, 3:01 PM aapl-20240928\nhttps://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm 33/78\nGross Marg"
+  },
+  {
+    "question": "As of October 18, 2024, how many shares of common stock were issued and outstanding for the Registrant?",
+    "ground_truth_answer": "15,115,823,000 shares of common stock were issued and outstanding as of October 18, 2024.",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "shares of common stock",
+      "October 18, 2024",
+      "issued and outstanding"
+    ],
+    "source_document": "AAPL-2024.pdf",
+    "source_chunk": "Indicate by check mark whether any of those error corrections are restatements that required a recovery analysis of incentive-based compensation\nreceived by any of the registrant\u2019s executive of\ufb01cers during the relevant recovery period pursuant to \u00a7240.10D-1(b). \u2610 \nIndicate by check mark whether the Registrant is a shell company (as de\ufb01ned in Rule 12b-2 of the Act).\nYes\u00a0\u00a0\u2610 \u00a0\u00a0\u00a0\u00a0\u00a0No\u00a0\u00a0\u2612 \nThe aggregate market value of the voting and non-voting stock held by non-af\ufb01liates of the Registrant, as of Marc"
+  },
+  {
+    "question": "What notes are included in the Officer's Certificate dated February 8, 2021?",
+    "ground_truth_answer": "The Officer's Certificate dated February 8, 2021 includes forms of global notes representing the 0.700% Notes due 2026, 1.200% Notes due 2028, 1.650% Notes due 2031, 2.375% Notes due 2041, 2.650% Notes due 2051 and 2.800% Notes due 2061.",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "Officer's Certificate",
+      "February 8, 2021",
+      "global notes"
+    ],
+    "source_document": "AAPL-2024.pdf",
+    "source_chunk": "8-K 4.1 11/13/17\n4.19 Indenture, dated as of November 5, 2018, between the Registrant and The Bank ofNew York Mellon Trust Company, N.A., as Trustee. S-3 4.1 11/5/18\n4.20 Of\ufb01cer\u2019s Certi\ufb01cate of the Registrant, dated as of September 11, 2019, includingforms of global notes representing the 1.700% Notes due 2022, 1.800% Notes due2024, 2.050% Notes due 2026, 2.200% Notes due 2029 and 2.950% Notes due2049.\n8-K 4.1 9/11/19\n4.21 Of\ufb01cer\u2019s Certi\ufb01cate of the Registrant, dated as of November 15, 2019, inc"
+  },
+  {
+    "question": "What are the specific factors that pose risks and uncertainties to Apple's retail operations according to the 2024 Form 10-K?",
+    "ground_truth_answer": "According to the chunk, the factors include: the Company's ability to manage costs associated with retail store construction and operation; manage relationships with existing retail partners; manage costs associated with fluctuations in the value of retail inventory; and obtain and renew leases in quality retail locations at a reasonable cost. Additionally, macroeconomic factors could have an adverse effect on general retail activity.",
+    "question_type": "factual",
+    "difficulty": "medium",
+    "key_terms": [
+      "retail operations",
+      "risks and uncertainties",
+      "retail store construction",
+      "retail partners",
+      "retail inventory",
+      "leases",
+      "macroeconomic factors"
+    ],
+    "source_document": "AAPL-2024.pdf",
+    "source_chunk": "operations and \ufb01nancial condition.\nThe Company\u2019s retail stores are subject to numerous risks and uncertainties.\nThe Company\u2019s retail operations are subject to many factors that pose risks and uncertainties and could adversely impact the\nCompany\u2019s business, results of operations and \ufb01nancial condition, including macroeconomic factors that could have an adverse effect on\ngeneral retail activity. Other factors include the Company\u2019s ability to: manage costs associated with retail store construction "
+  },
+  {
+    "question": "What is the range of gross unrecognized tax benefits that Apple believes could decrease in the next 12 months?",
+    "ground_truth_answer": "Apple believes it is reasonably possible that its gross unrecognized tax benefits could decrease between approximately $5 billion and $13 billion in the next 12 months, primarily related to intercompany transfer pricing and deemed repatriation tax.",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "gross unrecognized tax benefits",
+      "$5 billion",
+      "$13 billion",
+      "12 months",
+      "intercompany transfer pricing",
+      "deemed repatriation tax"
+    ],
+    "source_document": "AAPL-2024.pdf",
+    "source_chunk": "Increases related to tax positions taken during the current year 2,542\u00a0 2,628\u00a0 1,936\u00a0\nDecreases related to settlements with taxing authorities (1,070) (19) (28)\nDecreases related to expiration of the statute of limitations (229) (494) (929)\nEnding balances $ 22,038\u00a0 $ 19,454\u00a0 $ 16,758\u00a0\nThe Company is subject to taxation and \ufb01les income tax returns in the U.S. federal jurisdiction and many state and foreign jurisdictions.\nTax years after 2017 for the U.S. federal jurisdiction, and after 2014 in c"
+  },
+  {
+    "question": "What was the weighted-average interest rate of Apple's commercial paper as of September 28, 2024, and how did it compare to the prior year?",
+    "ground_truth_answer": "The weighted-average interest rate of Apple's commercial paper was 5.00% as of September 28, 2024, compared to 5.28% as of September 30, 2023, representing a decrease of 28 basis points year-over-year.",
+    "question_type": "comparative",
+    "difficulty": "medium",
+    "key_terms": [
+      "commercial paper",
+      "weighted-average interest rate",
+      "September 28, 2024",
+      "September 30, 2023"
+    ],
+    "source_document": "AAPL-2024.pdf",
+    "source_chunk": "facilities and retail space, that had not yet commenced. These leases will commence between 2025 and 2026, with lease terms ranging\nfrom less than 1 year to 21 years.\nApple Inc. | 2024 Form 10-K | 42\n4/21/26, 3:01 PM aapl-20240928\nhttps://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm 57/78\n4/21/26, 3:01 PM aapl-20240928\nhttps://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm 58/78\nNote 9 \u2013 Debt\nCommercial Paper\nThe Company issues unsecure"
+  },
+  {
+    "question": "Where is information about Apple's insider trading policy located in the Form 10-K filing?",
+    "ground_truth_answer": "A copy of the Company's insider trading policy is filed as Exhibit 19.1 to the Form 10-K.",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "insider trading policy",
+      "Exhibit 19.1",
+      "Form 10-K"
+    ],
+    "source_document": "AAPL-2024.pdf",
+    "source_chunk": "designed to promote compliance with insider trading laws, rules and regulations, and listing standards applicable to the Company. A copy\nof the Company\u2019s insider trading policy is \ufb01led as Exhibit 19.1 to this Form 10-K.\nThe remaining information required by this Item will be included in the Company\u2019s de\ufb01nitive proxy statement to be \ufb01led with the SEC\nwithin 120 days after September\u00a028, 2024, in connection with the solicitation of proxies for the Company\u2019s 2025 annual meeting of\nshareholders (the "
+  },
+  {
+    "question": "What was Apple's provision for income taxes in 2024, and how did it compare to 2023?",
+    "ground_truth_answer": "Apple's provision for income taxes in 2024 was $29,749 million, which was higher than the 2023 provision of $16,741 million. The increase was primarily due to a one-time income tax charge of $10.2 billion, net, related to the State Aid Decision.",
+    "question_type": "comparative",
+    "difficulty": "medium",
+    "key_terms": [
+      "provision for income taxes",
+      "2024",
+      "2023",
+      "State Aid Decision",
+      "$10.2 billion"
+    ],
+    "source_document": "AAPL-2024.pdf",
+    "source_chunk": "Provision for Income Taxes\nProvision for income taxes, effective tax rate and statutory federal income tax rate for 2024, 2023 and 2022 were as follows (dollars in\nmillions):\n2024 2023 2022\nProvision for income taxes $ 29,749\u00a0 $ 16,741\u00a0 $ 19,300\u00a0\nEffective tax rate 24.1\u00a0% 14.7\u00a0% 16.2\u00a0%\nStatutory federal income tax rate 21\u00a0% 21\u00a0% 21\u00a0%\nThe Company\u2019s effective tax rate for 2024 was higher than the statutory federal income tax rate due primarily to a one-time income tax\ncharge of $10.2\u00a0billion, net,"
+  },
+  {
+    "question": "As of September 28, 2024, what was the total amount of gross unrecognized tax benefits that would impact Apple's effective tax rate if recognized?",
+    "ground_truth_answer": "$10.8 billion. According to the document, as of September 28, 2024, the total amount of gross unrecognized tax benefits was $22.0 billion, of which $10.8 billion, if recognized, would impact the Company's effective tax rate.",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "unrecognized tax benefits",
+      "September 28, 2024",
+      "effective tax rate",
+      "$10.8 billion"
+    ],
+    "source_document": "AAPL-2024.pdf",
+    "source_chunk": "Minimum tax on foreign earnings 1,674\u00a0 1,940\u00a0\nUnrealized gains \u2014\u00a0 511\u00a0\nOther 455\u00a0 490\u00a0\nTotal deferred tax liabilities 6,805\u00a0 7,118\u00a0\nNet deferred tax assets $ 19,202\u00a0 $ 17,251\u00a0\nAs of September\u00a028, 2024, the Company had $5.1\u00a0billion in foreign tax credit carryforwards in Ireland and $3.6\u00a0billion in California R&D\ncredit carryforwards, both of which can be carried forward inde\ufb01nitely. A valuation allowance has been recorded for the credit\ncarryforwards and a portion of other temporary differences.\n"
+  },
+  {
+    "question": "What types of derivative instruments does the Company use to hedge exposures to foreign exchange rate fluctuations?",
+    "ground_truth_answer": "The Company uses derivative instruments, such as foreign currency forward and option contracts, to hedge certain exposures to fluctuations in foreign exchange rates.",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "derivative instruments",
+      "foreign currency forward",
+      "option contracts",
+      "hedge",
+      "foreign exchange rates"
+    ],
+    "source_document": "AAPL-2024.pdf",
+    "source_chunk": "currency\u2013denominated sales and earnings, could cause the Company to reduce international pricing or incur losses on its foreign\ncurrency derivative instruments, thereby limiting the bene\ufb01t. Additionally, strengthening of foreign currencies may increase the\nCompany\u2019s cost of product components denominated in those currencies, thus adversely affecting gross margins.\nThe Company uses derivative instruments, such as foreign currency forward and option contracts, to hedge certain exposures to\n\ufb02uctuat"
+  },
+  {
+    "question": "What were the fair values of Apple's Notes as of September 28, 2024 and September 30, 2023?",
+    "ground_truth_answer": "As of September 28, 2024, the fair value of the Company's Notes was $88.4 billion, and as of September 30, 2023, it was $90.8 billion, both based on Level 2 inputs.",
+    "question_type": "comparative",
+    "difficulty": "easy",
+    "key_terms": [
+      "fair value",
+      "Notes",
+      "September 28, 2024",
+      "September 30, 2023",
+      "$88.4 billion",
+      "$90.8 billion"
+    ],
+    "source_document": "AAPL-2024.pdf",
+    "source_chunk": "rate risk on certain of its foreign currency\u2013denominated notes, the Company uses cross-currency swaps to effectively convert these\nnotes to U.S. dollar\u2013denominated notes.\nThe effective interest rates for the Notes include the interest on the Notes, amortization of the discount or premium and, if applicable,\nadjustments related to hedging.\nThe future principal payments for the Company\u2019s Notes as of September\u00a028, 2024, are as follows (in millions):\n2025 $ 10,930\u00a0\n2026 12,342\u00a0\n2027 9,936\u00a0\n2028 7,80"
+  },
+  {
+    "question": "What types of instruments does Apple use to protect gross margins from foreign exchange rate fluctuations?",
+    "ground_truth_answer": "Apple may use forwards, options or other instruments to protect gross margins from fluctuations in foreign exchange rates.",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "foreign exchange",
+      "hedging instruments",
+      "gross margins",
+      "forwards",
+      "options"
+    ],
+    "source_document": "AAPL-2024.pdf",
+    "source_chunk": "However, the Company may choose not to hedge certain exposures for a variety of reasons including accounting considerations or the\nprohibitive economic cost of hedging particular exposures. There can be no assurance the hedges will offset more than a portion of the\n\ufb01nancial impact resulting from movements in foreign exchange or interest rates.\nThe Company classi\ufb01es cash \ufb02ows related to derivative instruments in the same section of the Consolidated Statements of Cash Flows\nas the items being hedg"
+  },
+  {
+    "question": "According to the document, what are the potential business consequences for Apple if new and changing laws and regulations are not properly managed?",
+    "ground_truth_answer": "New and changing laws and regulations can adversely affect the Company's business by increasing the Company's costs, limiting the Company's ability to offer a product, service or feature to customers, imposing changes to the design of the Company's products and services, impacting customer demand for the Company's products and services, and requiring changes to the Company's business or supply chain.",
+    "question_type": "analytical",
+    "difficulty": "medium",
+    "key_terms": [
+      "new and changing laws and regulations",
+      "adversely affect",
+      "business consequences",
+      "costs",
+      "product design",
+      "customer demand"
+    ],
+    "source_document": "AAPL-2024.pdf",
+    "source_chunk": "electronic waste, recycling, product design and climate change.\nCompliance with these laws and regulations is onerous and expensive. New and changing laws and regulations can adversely affect the\nCompany\u2019s business by increasing the Company\u2019s costs, limiting the Company\u2019s ability to offer a product, service or feature to\ncustomers, imposing changes to the design of the Company\u2019s products and services, impacting customer demand for the Company\u2019s\nproducts and services, and requiring changes to the"
+  },
+  {
+    "question": "According to the document, what types of intellectual property rights does Apple protect in the U.S. and various foreign countries?",
+    "ground_truth_answer": "Patents, designs, copyrights, trademarks, trade secrets and other forms of intellectual property rights.",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "intellectual property rights",
+      "patents",
+      "designs",
+      "copyrights",
+      "trademarks",
+      "trade secrets"
+    ],
+    "source_document": "AAPL-2024.pdf",
+    "source_chunk": "software and services. This includes patents, designs, copyrights, trademarks, trade secrets and other forms of intellectual property\nrights in the U.S. and various foreign countries. Although the Company believes the ownership of such intellectual property rights is an\nimportant factor in differentiating its business and that its success does depend in part on such ownership, the Company relies primarily\non the innovative skills, technical competence and marketing abilities of its personnel.\nTh"
+  },
+  {
+    "question": "How many weeks did Apple's fiscal years 2024 and 2022 each span?",
+    "ground_truth_answer": "Fiscal years 2024 and 2022 each spanned 52 weeks.",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "fiscal year",
+      "weeks",
+      "2024",
+      "2022"
+    ],
+    "source_document": "AAPL-2024.pdf",
+    "source_chunk": "period\u2019s presentation.\nThe Company\u2019s \ufb01scal year is the 52- or 53-week period that ends on the last Saturday of September. An additional week is included in\nthe \ufb01rst \ufb01scal quarter every \ufb01ve or six years to realign the Company\u2019s \ufb01scal quarters with calendar quarters, which occurred in the \ufb01rst\n\ufb01scal quarter of 2023. The Company\u2019s \ufb01scal years 2024 and 2022 spanned 52 weeks each, whereas \ufb01scal year 2023 spanned 53\nweeks. Unless otherwise stated, references to particular years, quarters, months and p"
+  },
+  {
+    "question": "As of September 28, 2024, what was the total amount of Apple's deemed repatriation tax payable, and how much of this was expected to be paid within 12 months?",
+    "ground_truth_answer": "As of September 28, 2024, the balance of the deemed repatriation tax payable was $16.5 billion, with $7.2 billion expected to be paid within 12 months.",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "deemed repatriation tax payable",
+      "September 28, 2024",
+      "$16.5 billion",
+      "$7.2 billion"
+    ],
+    "source_document": "AAPL-2024.pdf",
+    "source_chunk": "individual suppliers. As of September\u00a028, 2024, the Company had manufacturing purchase obligations of $53.0 billion, with $52.9 billion\npayable within 12 months.\nOther Purchase Obligations\nThe Company\u2019s other purchase obligations primarily consist of noncancelable obligations to acquire capital assets, including assets\nrelated to product manufacturing, and noncancelable obligations related to supplier arrangements, licensed intellectual property and\ncontent, and distribution rights. As of Septem"
+  },
+  {
+    "question": "What does the asterisk notation '**' indicate in the exhibit list of Apple's 2024 Form 10-K?",
+    "ground_truth_answer": "According to the document, '**' indicates exhibits that were 'Filed herewith.'",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "exhibit",
+      "filed herewith",
+      "notation"
+    ],
+    "source_document": "AAPL-2024.pdf",
+    "source_chunk": "21.1** Subsidiaries of the Registrant.\n23.1** Consent of Independent Registered Public Accounting Firm.\n24.1** Power of Attorney (included on the Signatures page of this Annual Report on Form10-K).\n31.1** Rule 13a-14(a) / 15d-14(a) Certi\ufb01cation of Chief Executive Of\ufb01cer.\n31.2** Rule 13a-14(a) / 15d-14(a) Certi\ufb01cation of Chief Financial Of\ufb01cer.\n32.1*** Section 1350 Certi\ufb01cations of Chief Executive Of\ufb01cer and Chief Financial Of\ufb01cer.\n97.1*, ** Rule 10D-1 Recovery Policy\nApple Inc. | 2024 Form 10-K "
+  },
+  {
+    "question": "What are the five reportable segments that Apple manages its business on a geographic basis?",
+    "ground_truth_answer": "The Company's reportable segments consist of the Americas, Europe, Greater China, Japan and Rest of Asia Pacific.",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "reportable segments",
+      "geographic basis",
+      "Americas",
+      "Europe",
+      "Greater China",
+      "Japan",
+      "Rest of Asia Pacific"
+    ],
+    "source_document": "AAPL-2024.pdf",
+    "source_chunk": "stations; Apple News+, a subscription news and magazine service; and Apple TV+, which offers exclusive original content and live\nsports.\nPayment Services\nThe Company offers payment services, including Apple Card, a co-branded credit card, and Apple Pay, a cashless payment service.\nSegments\nThe Company manages its business primarily on a geographic basis. The Company\u2019s reportable segments consist of the Americas,\nEurope, Greater China, Japan and Rest of Asia Paci\ufb01c. Americas includes both North a"
+  },
+  {
+    "question": "What was Apple's diluted earnings per share for 2024, and how did it compare to 2023?",
+    "ground_truth_answer": "Apple's diluted earnings per share for 2024 was $6.08, compared to $6.13 in 2023, representing a decrease of $0.05 per share.",
+    "question_type": "comparative",
+    "difficulty": "easy",
+    "key_terms": [
+      "diluted earnings per share",
+      "2024",
+      "2023",
+      "$6.08",
+      "$6.13"
+    ],
+    "source_document": "AAPL-2024.pdf",
+    "source_chunk": "within one-to-two years, 9% within two-to-three years and 2% in greater than three years.\nNote 3 \u2013 Earnings Per Share\nThe following table shows the computation of basic and diluted earnings per share for 2024, 2023 and 2022 (net income in millions and\nshares in thousands):\n2024 2023 2022\nNumerator:\nNet income $ 93,736\u00a0 $ 96,995\u00a0 $ 99,803\u00a0\nDenominator:\nWeighted-average basic shares outstanding 15,343,783\u00a0 15,744,231\u00a0 16,215,963\u00a0\nEffect of dilutive share-based awards 64,312\u00a0 68,316\u00a0 109,856\u00a0\nWeigh"
+  },
+  {
+    "question": "What are the four maturity dates and corresponding interest rates for the notes included in the Officer's Certificate dated August 8, 2022?",
+    "ground_truth_answer": "The notes are: 3.250% Notes due 2029, 3.350% Notes due 2032, 3.950% Notes due 2052, and 4.100% Notes due 2062.",
+    "question_type": "factual",
+    "difficulty": "easy",
+    "key_terms": [
+      "Officer's Certificate",
+      "August 8, 2022",
+      "notes",
+      "interest rates",
+      "maturity dates"
+    ],
+    "source_document": "AAPL-2024.pdf",
+    "source_chunk": "8-K 4.1 2/8/21\n4.25 Of\ufb01cer\u2019s Certi\ufb01cate of the Registrant, dated as of August 5, 2021, including forms ofglobal notes representing the 1.400% Notes due 2028, 1.700% Notes due 2031,2.700% Notes due 2051 and 2.850% Notes due 2061.\n8-K 4.1 8/5/21\n4.26 Indenture, dated as of October 28, 2021, between the Registrant and The Bank ofNew York Mellon Trust Company, N.A., as Trustee. S-3 4.1 10/29/21\n4.27 Of\ufb01cer\u2019s Certi\ufb01cate of the Registrant, dated as of August 8, 2022, including forms ofglobal notes rep"
+  }
 ]

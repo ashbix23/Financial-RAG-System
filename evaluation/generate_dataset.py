@@ -24,16 +24,18 @@ import random
 import sys
 import time
 
-sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+_PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, _PROJECT_ROOT)
 
 from dotenv import load_dotenv
-load_dotenv()
+load_dotenv(dotenv_path=os.path.join(_PROJECT_ROOT, ".env"))
 
 import anthropic
+from langchain_text_splitters import RecursiveCharacterTextSplitter
 from loguru import logger
+from pypdf import PdfReader
 
 from app.core.config import settings
-from app.services.document import document_service
 
 
 _SYSTEM_PROMPT = (
@@ -128,6 +130,31 @@ def _generate_pairs(
     return []
 
 
+def _extract_chunks(doc_path: str) -> list[dict]:
+    """Extract text from a PDF/TXT/HTML and split into chunks."""
+    ext = os.path.splitext(doc_path)[1].lower()
+    filename = os.path.basename(doc_path)
+
+    if ext == ".pdf":
+        reader = PdfReader(doc_path)
+        full_text = "\n".join(
+            page.extract_text() or "" for page in reader.pages
+        )
+    elif ext in (".txt", ".html", ".htm"):
+        with open(doc_path, "r", encoding="utf-8", errors="ignore") as f:
+            full_text = f.read()
+    else:
+        raise ValueError(f"Unsupported file type: {ext}")
+
+    splitter = RecursiveCharacterTextSplitter(
+        chunk_size=1500,
+        chunk_overlap=200,
+        separators=["\n\n", "\n", ". ", " ", ""],
+    )
+    texts = splitter.split_text(full_text)
+    return [{"id": f"{filename}#chunk{i}", "text": t} for i, t in enumerate(texts) if t.strip()]
+
+
 def _process_document(
     client: anthropic.Anthropic,
     doc_path: str,
@@ -139,13 +166,7 @@ def _process_document(
     filename = os.path.basename(doc_path)
     logger.info(f"Parsing {filename}...")
 
-    metadata = {
-        "file_id": filename,
-        "filename": filename,
-        "user_id": "golden_dataset_generator",
-        "extension": os.path.splitext(filename)[1].lower(),
-    }
-    chunks = document_service.process_file(doc_path, metadata)
+    chunks = _extract_chunks(doc_path)
 
     if not chunks:
         logger.warning(f"No chunks extracted from {filename} — skipping.")
@@ -216,7 +237,7 @@ def main() -> None:
             logger.error(f"File not found: {path}")
         sys.exit(1)
 
-    api_key = settings.ANTHROPIC_API_KEY or os.getenv("ANTHROPIC_API_KEY")
+    api_key = os.getenv("ANTHROPIC_API_KEY")
     if not api_key:
         logger.error("ANTHROPIC_API_KEY not set. Add it to your .env file.")
         sys.exit(1)
