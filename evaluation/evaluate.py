@@ -77,7 +77,6 @@ async def _live_pipeline(question: str, user_id: str) -> tuple[str, list[str]]:
 
 async def _offline_pipeline(question: str, source_chunk: str) -> tuple[str, list[str]]:
     """Generate an answer using the stored source chunk as context (no retrieval)."""
-    from app.services.search import RetrievalResult
     # Wrap the stored chunk as a single [doc-1] labeled context
     labeled = f"[doc-1] source_document\n{source_chunk}"
     sources = [{"label": "[doc-1]", "filename": "source_document"}]
@@ -204,16 +203,23 @@ def main() -> None:
         embeddings=ragas_embeddings,
     )
 
-    # Save results
+    # Save results. Newer RAGAS versions return per-sample score lists instead of a
+    # scalar mean, so aggregate from the dataframe (ignoring NaN from failed samples).
     scores_df = result.to_pandas()
+
+    def _mean(col: str) -> float:
+        if col not in scores_df.columns:
+            return 0.0
+        return round(float(scores_df[col].dropna().mean() or 0.0), 4)
+
     summary = {
         "mode": args.mode,
         "model": args.model,
         "num_questions": len(golden),
-        "faithfulness": round(float(result["faithfulness"]), 4),
-        "answer_relevancy": round(float(result["answer_relevancy"]), 4),
-        "context_precision": round(float(result["context_precision"]), 4),
-        "context_recall": round(float(result["context_recall"]), 4),
+        "faithfulness": _mean("faithfulness"),
+        "answer_relevancy": _mean("answer_relevancy"),
+        "context_precision": _mean("context_precision"),
+        "context_recall": _mean("context_recall"),
     }
     output = {"summary": summary, "per_question": scores_df.to_dict(orient="records")}
 

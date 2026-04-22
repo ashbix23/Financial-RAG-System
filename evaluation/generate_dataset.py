@@ -111,7 +111,12 @@ def _generate_pairs(
             # Strip markdown code fences if present
             if raw.startswith("```"):
                 parts = raw.split("```")
-                raw = parts[1].lstrip("json").strip() if len(parts) > 1 else raw
+                if len(parts) > 1:
+                    inner = parts[1]
+                    # Drop an optional language tag ("json") on the first line
+                    if inner.startswith("json"):
+                        inner = inner[4:]
+                    raw = inner.strip()
             pairs = json.loads(raw)
             for p in pairs:
                 p["source_document"] = filename

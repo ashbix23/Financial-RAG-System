@@ -1,6 +1,6 @@
 """RAG query API: retrieve context, rerank, and generate answers with citations."""
 
-from fastapi import APIRouter, HTTPException
+from fastapi import APIRouter
 from loguru import logger
 from pydantic import BaseModel
 
