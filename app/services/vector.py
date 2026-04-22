@@ -5,9 +5,10 @@ from typing import Any, Dict, List
 
 from loguru import logger
 from pinecone import Pinecone
-from sentence_transformers import SentenceTransformer
 
 from app.core.config import settings
+from app.services.bm25 import bm25_index
+from app.services.embeddings import get_embedding_model
 
 
 class VectorService:
@@ -18,11 +19,7 @@ class VectorService:
     """
 
     def __init__(self) -> None:
-        """Load the embedding model and connect to Pinecone."""
-        logger.info(f"Loading embedding model: {settings.EMBEDDING_MODEL_NAME}...")
-        self.model = SentenceTransformer(settings.EMBEDDING_MODEL_NAME)
-        
-        # Initializing Pinecone
+        """Connect to Pinecone (embedding model loaded lazily on first use)."""
         self.pc = Pinecone(api_key=settings.PINECONE_API_KEY)
         self.index = self.pc.Index(settings.PINECONE_INDEX_NAME)
         logger.info("Pinecone connection established.")
@@ -86,7 +83,7 @@ class VectorService:
         
         return sanitized
 
-    async def upsert_chunks(self, chunks: List[Dict[str, Any]]) -> None:
+    def upsert_chunks(self, chunks: List[Dict[str, Any]]) -> None:
         """Embed text chunks and upsert them to Pinecone in batches of 100.
 
         Each chunk must have "id", "text", and "metadata". Metadata should
@@ -115,7 +112,7 @@ class VectorService:
             
             try:
                 # Generating Embeddings
-                embeddings = self.model.encode(texts, convert_to_numpy=True).tolist()
+                embeddings = get_embedding_model().encode(texts, convert_to_numpy=True).tolist()
                 
                 # Preparing Pinecone Records
                 vectors_to_upsert = []
@@ -136,8 +133,12 @@ class VectorService:
 
             except Exception as e:
                 logger.error(f"Failed to upsert batch starting at index {i}: {str(e)}")
-                raise e
+                raise
 
         logger.info(f"Vector ingestion complete. Total chunks upserted: {total_chunks}")
+
+        # Populate BM25 index so keyword search covers the same documents
+        user_id = chunks[0]["metadata"].get("user_id", "default_user") if chunks else "default_user"
+        bm25_index.add_chunks(user_id, chunks)
 
 vector_service = VectorService()

@@ -44,6 +44,12 @@ env/
 
 # Project-specific
 data/temp/
+# Large source PDFs for evaluation — download from SEC EDGAR (see README)
+data/*.pdf
+# Persisted BM25 index (rebuilt on ingestion)
+data/bm25_index.json
+# RAGAS evaluation outputs
+evaluation/results*.json
 *.save
 
 # Testing and coverage
@@ -52,6 +58,5 @@ htmlcov/
 .pytest_cache/
 .mypy_cache/
 
-*.sh
 DEPLOYMENT.md
 .gcloudignore

@@ -22,7 +22,7 @@ class DocumentService:
             separators=["\n\n", "\n", ". ", " ", ""]
         )
 
-    async def process_file(self, file_path: str, metadata: dict) -> List[dict]:
+    def process_file(self, file_path: str, metadata: dict) -> List[dict]:
         """Parse a file, chunk it, and format chunks for Pinecone upsert.
 
         Uses UnstructuredFileLoader (elements mode) and RecursiveCharacterTextSplitter.

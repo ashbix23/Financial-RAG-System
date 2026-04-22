@@ -6,7 +6,6 @@ import uuid
 
 from fastapi import APIRouter, File, HTTPException, BackgroundTasks, Request, UploadFile, Form
 from loguru import logger
-from pinecone import Pinecone
 
 from app.core.config import settings
 from app.services.document import document_service
@@ -40,7 +39,7 @@ async def run_ingestion_pipeline(file_path: str, metadata: dict) -> None:
         
         # 1. Parsing and Chunking
         logger.info(f"Step 1/3: Parsing and chunking document: {file_path}")
-        chunks = await document_service.process_file(file_path, metadata)
+        chunks = document_service.process_file(file_path, metadata)
         
         if not chunks:
             logger.warning(f"No chunks generated from {file_path}. File may be empty or unparseable.")
@@ -50,7 +49,7 @@ async def run_ingestion_pipeline(file_path: str, metadata: dict) -> None:
         
         # Embedding and Upserting
         logger.info(f"Step 3/3: Generating embeddings and upserting to Pinecone...")
-        await vector_service.upsert_chunks(chunks)
+        vector_service.upsert_chunks(chunks)
         
         logger.info(
             f"Successfully ingested document: file_id={file_id}, filename={filename}, "
@@ -182,14 +181,13 @@ async def get_processing_status(file_id: str, user_id: str = "default_user"):
         Dict with status ("processing", "completed", or "not_found") and chunk_count.
     """
     try:
-        # Initialize Pinecone connection
-        pc = Pinecone(api_key=settings.PINECONE_API_KEY)
-        index = pc.Index(settings.PINECONE_INDEX_NAME)
-        
+        # Use the shared Pinecone index from vector_service instead of opening a new connection
+        index = vector_service.index
+
         # Query Pinecone with metadata filter to check if chunks exist for this file_id
         # Use a dummy zero vector since we only care about metadata filtering
         dummy_vector = [0.0] * settings.PINECONE_DIMENSION
-        
+
         try:
             search_results = index.query(
                 vector=dummy_vector,
